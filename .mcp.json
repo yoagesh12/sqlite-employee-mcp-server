@@ -1,0 +1,14 @@
+{
+	"mcpServers": {
+		"sqliteEmployee": {
+			"type": "stdio",
+			"command": "C:\\Users\\Yoagesh\\Desktop\\sqlite_employee_mcp\\venv\\Scripts\\python.exe",
+			"args": [
+				"C:\\Users\\Yoagesh\\Desktop\\sqlite_employee_mcp\\server.py"
+			],
+			"tools": [
+				"*"
+			]
+		}
+	}
+}
